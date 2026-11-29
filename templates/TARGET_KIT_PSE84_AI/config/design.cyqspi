@@ -102,8 +102,8 @@
             <MemoryMapped>true</MemoryMapped>
             <DualQuad>None</DualQuad>
             <StartAddress>0x64000000</StartAddress>
-            <Size>0x4000000</Size>
-            <EndAddress>0x67FFFFFF</EndAddress>
+            <Size>0x1000000</Size>
+            <EndAddress>0x64FFFFFF</EndAddress>
             <WriteEnable>true</WriteEnable>
             <Encrypt>false</Encrypt>
             <DataSelect>OCTAL_SPI_DATA_0_7</DataSelect>

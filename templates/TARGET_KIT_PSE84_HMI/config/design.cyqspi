@@ -98,7 +98,7 @@
         </SlotConfig>
         <SlotConfig>
             <SlaveSlot>6</SlaveSlot>
-            <MemoryId>S70KS1283 (200 MHz)</MemoryId>
+            <MemoryId>S80KS5123</MemoryId>
             <MemoryMapped>true</MemoryMapped>
             <DualQuad>None</DualQuad>
             <StartAddress>0x64000000</StartAddress>
@@ -107,7 +107,7 @@
             <WriteEnable>true</WriteEnable>
             <Encrypt>false</Encrypt>
             <DataSelect>OCTAL_SPI_DATA_0_7</DataSelect>
-            <MemoryConfigsPath>S70KS1283 (200 MHz)</MemoryConfigsPath>
+            <MemoryConfigsPath>S80KS5123</MemoryConfigsPath>
             <ConfigDataInFlash>false</ConfigDataInFlash>
             <MergeTimeout>CY_SMIF_MERGE_TIMEOUT_4096_CYCLES</MergeTimeout>
         </SlotConfig>

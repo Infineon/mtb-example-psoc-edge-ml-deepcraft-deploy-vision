@@ -885,17 +885,14 @@ static void _on_dev_ready(U8 dev_index)
                             {
                                 if (frame.bFrameIntervalType == 0)
                                 {
-                                    /* frame interval type zero (continuous frame interval) is almost never used by any device */ 
+                                    /* frame interval type zero (continuous frame interval) is almost never used by any device */
                                     USBH_Logf_Application(
-                                            "    frame Index %d, type %s, x %d, y %d, %d min frame interval, %d max frame interval, %d interval step",
+                                            "    frame Index %d, type %s, x %d, y %d, interval type %d",
                                             j,
                                             _frame_type_to_str(frame.FrameType),
                                             frame.wWidth,
                                             frame.wHeight,
-                                            frame.bFrameIntervalType,
-                                            frame.u.dwMinFrameInterval,
-                                            frame.u.dwMaxFrameInterval,
-                                            frame.u.dwFrameIntervalStep);
+                                            frame.bFrameIntervalType);
                                 }
                                 else
                                 {

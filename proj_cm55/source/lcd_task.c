@@ -593,7 +593,7 @@ void update_box_data(vg_lite_buffer_t *render_target, prediction_od_t *predictio
     for (int32_t i = 0; i < prediction->count; i++) {
         int32_t jj = i << 2;
         int32_t id = prediction->class_id[i];
-        int32_t cid = (id >= 0) ? (id % 3) + 1 : 0;
+        int32_t cid = (id % 3) + 1;
 
         int32_t cam_xmin = prediction->bbox_int16[jj];
         int32_t cam_ymin = prediction->bbox_int16[jj + 1];
